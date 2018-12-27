@@ -9,4 +9,4 @@ _Observação: neste tutorial, usaremos o Phantom 4 Pro para teste, usaremos o A
 
 ## Preparação
 ### Configurar o ambiente de desenvolvimento do Android
-Ao longo deste tutorial, usaremos o Android Studio 3.2.1, que você pode baixar aqui:[Android Studio](http://developer.android.com/sdk/index.html)
+Ao longo deste tutorial, usaremos o Android Studio 3.2.1, que você pode baixar aqui: [Android Studio](http://developer.android.com/sdk/index.html)
