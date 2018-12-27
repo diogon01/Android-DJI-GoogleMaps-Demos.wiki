@@ -12,5 +12,5 @@ _Observação: neste tutorial, usaremos o Phantom 4 Pro para teste, usaremos o A
 Ao longo deste tutorial, usaremos o Android Studio 3.2.1, que você pode baixar aqui: [Android Studio](http://developer.android.com/sdk/index.html)
 ### Dji Android MobileSDK
 Você pode baixar o mais recente Android SDK aqui: [DJI Mobile SDK para Android](https://github.com/dji-sdk/Mobile-SDK-Android)
-### Configurating Google Maps Android API
+### Configurar a API do Google Maps para Android
 Para o mapa funcionar precisamos criar uma chave de autenticaçao no serviço do Google. A criaçao das chaves é feita no Google Developer Console, pode ser acessado na seguinte pagina: [Google Developer Console](https://console.developers.google.com)
