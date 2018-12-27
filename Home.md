@@ -24,6 +24,7 @@ A API do Google Maps para Android está incluída no pacote do Google Play Servi
 Depois que o pacote do Google Play Services for instalado. Abra o arquivo do Gradle e adicione os pacotes de bibliotecas do DJI:
 `implementation 'com.google.android.gms:play-services-maps:12.0.0'`
 ![Build-Gradle Mobile-SDK](https://github.com/diogon01/Android-DJI-GoogleMaps-Demos/blob/master/wiki/images/build.gradle.JPG)
+### 3. Abra o AndroidManifest.xml
 
 ```xml
 <!-- DJI SDK -->
