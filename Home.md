@@ -20,4 +20,40 @@ Abra o Android Studio e selecione **File -> New -> New Project** para criar um n
 _Você pode aprender a instalar e configurar o SDK do Google Play Services consultando o stackoverflow apresentado em: [Adicionando a versão do Google Play Services ao manifesto do seu aplicativo?](https://stackoverflow.com/questions/19879844/adding-google-play-services-version-to-your-apps-manifest)_
 
 A API do Google Maps para Android está incluída no pacote do Google Play Services. Você pode instalar o SDK do Google Play Services usando o Gerenciador do Android SDK, conforme mostrado abaixo:
+![Adicionando o Google Play ao projeto.](https://github.com/diogon01/Android-DJI-GoogleMaps-Demos/blob/master/wiki/images/google-play-service.JPG)
+Depois que o pacote do Google Play Services for instalado. Abra o arquivo do Gradle e adicione os pacotes de bibliotecas do DJI:
+`implementation 'com.google.android.gms:play-services-maps:12.0.0'`
+![Build-Gradle Mobile-SDK](https://github.com/diogon01/Android-DJI-GoogleMaps-Demos/blob/master/wiki/images/build.gradle.JPG)
 
+```xml
+<!-- DJI SDK -->
+
+        <uses-library android:name="com.android.future.usb.accessory" />
+
+        <meta-data
+            android:name="com.dji.sdk.API_KEY"
+            android:value="Sua chave DJI" />
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="Sua chave do googleMaps" />
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version" />
+
+        <activity
+            android:name="dji.sdk.sdkmanager.DJIAoaControllerActivity"
+            android:theme="@android:style/Theme.Translucent">
+            <intent-filter>
+                <action android:name="android.hardware.usb.action.USB_ACCESSORY_ATTACHED" />
+            </intent-filter>
+
+            <meta-data
+                android:name="android.hardware.usb.action.USB_ACCESSORY_ATTACHED"
+                android:resource="@xml/accessory_filter" />
+        </activity>
+
+        <service android:name="dji.sdk.sdkmanager.DJIGlobalService"></service>
+
+        <!-- DJI SDK -->
+
+```
