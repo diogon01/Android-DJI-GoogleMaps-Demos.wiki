@@ -18,3 +18,6 @@ Para o mapa funcionar precisamos criar uma chave de autenticaçao no serviço do
 Abra o Android Studio e selecione **File -> New -> New Project** para criar um novo projeto, chamado "GSDemo". Digite o domínio da empresa e o nome do pacote (aqui usamos "googlemap.gsdemo.agro42.com.gsdemo") que você quer e pressione Próximo. Defina a versão do SDIM do mimimum como `API 19: Android 4.4 (KitKat)` para "Telefone e Tablet" e pressione Avançar. Em seguida, selecione "Atividade Vazia" e pressione Próximo. Por último, deixe o nome da atividade como "MainActivity" e o nome do layout como "activity_main", pressione "Finish" para criar o projeto.
 ### 2. Adicionando o Google Play Services ao Projeto
 _Você pode aprender a instalar e configurar o SDK do Google Play Services consultando o stackoverflow apresentado em: [Adicionando a versão do Google Play Services ao manifesto do seu aplicativo?](https://stackoverflow.com/questions/19879844/adding-google-play-services-version-to-your-apps-manifest)_
+
+A API do Google Maps para Android está incluída no pacote do Google Play Services. Você pode instalar o SDK do Google Play Services usando o Gerenciador do Android SDK, conforme mostrado abaixo:
+
