@@ -25,7 +25,7 @@ Depois que o pacote do Google Play Services for instalado. Abra o arquivo do Gra
 `implementation 'com.google.android.gms:play-services-maps:12.0.0'`
 ![Build-Gradle Mobile-SDK](https://github.com/diogon01/Android-DJI-GoogleMaps-Demos/blob/master/wiki/images/build.gradle.JPG)
 ### 3. Abra o AndroidManifest.xml
-Depois que o pacote do Google Play Services for instalado. Abra o arquivo **AndroidManifest.xml** do seu aplicativo e adicione o seguinte elemento como um filho do elemento `<application>`:
+Depois que o pacote do Google Play Services for instalado. Abra o arquivo [AndroidManifest.xml](https://github.com/diogon01/Android-DJI-GoogleMaps-Demos/blob/master/app/src/main/AndroidManifest.xml) do seu aplicativo e adicione o seguinte elemento como um filho do elemento `<application>`:
 ```xml
 <!-- DJI SDK -->
 
