@@ -103,3 +103,24 @@ Finalmente, precisamos especificar o requisito para o OpenGL ES versão 2, adici
       android:required="true" />
 ```
 Para mais detalhes sobre a descrição das permissões, consulte [Documentação do Android Maps](https://developers.google.com/maps/documentation/android-sdk/config).
+### 5. Adicionando suporte a Multidex com Gradle
+Para usar o Google Play Service em no projeto, é preciso adicionar suporte ao Multidex para evitar o limite de 64 K com o Gradle.
+
+Modifique a configuração do arquivo [build.gradle](https://github.com/diogon01/Android-DJI-GoogleMaps-Demos/blob/master/app/build.gradle) no nível do módulo para incluir a biblioteca de suporte e ativar a saída multidex nas partes defaultConfig e dependencies, conforme mostrado no seguinte trecho de código:
+```gradle
+ defaultConfig {
+        // Pacote do projeto o identificador único
+        applicationId "googlemap.gsdemo.agro42.com.gsdemo"
+        // API Level min do projeo
+        minSdkVersion 19
+        // Api Level max utilizada para otimizar o build na compilação do código
+        targetSdkVersion 28
+        // Código para identificar o aplicativo na Google Play
+        versionCode 1
+        // Versão do código com formato Amigável usuário
+        versionName "1.0"
+        testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner"
+        // Ativando o suporte multidirecional.
+        multiDexEnabled true
+    }
+```
