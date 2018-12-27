@@ -108,7 +108,14 @@ Para usar o Google Play Service em no projeto, é preciso adicionar suporte ao M
 
 Modifique a configuração do arquivo [build.gradle](https://github.com/diogon01/Android-DJI-GoogleMaps-Demos/blob/master/app/build.gradle) no nível do módulo para incluir a biblioteca de suporte e ativar a saída multidex nas partes defaultConfig e dependencies, conforme mostrado no seguinte trecho de código:
 ```gradle
- defaultConfig {
+//Aplica plugin 'android' de compilaçao do codigo
+apply plugin: 'com.android.application'
+// Esse elemento configura os parametros de compilação do código
+android {
+    // API Level usada para compilar o código(deve sempre ser a ultima)
+    compileSdkVersion 28
+    // Este elemento configura os itens do AndroidManifest.xml
+    defaultConfig {
         // Pacote do projeto o identificador único
         applicationId "googlemap.gsdemo.agro42.com.gsdemo"
         // API Level min do projeo
@@ -123,4 +130,35 @@ Modifique a configuração do arquivo [build.gradle](https://github.com/diogon01
         // Ativando o suporte multidirecional.
         multiDexEnabled true
     }
-```
+    packagingOptions {
+        doNotStrip "*/*/libdjivideo.so"
+        doNotStrip "*/*/libSDKRelativeJNI.so"
+        doNotStrip "*/*/libFlyForbid.so"
+        doNotStrip "*/*/libduml_vision_bokeh.so"
+        doNotStrip "*/*/libyuv2.so"
+        doNotStrip "*/*/libGroudStation.so"
+        doNotStrip "*/*/libFRCorkscrew.so"
+        doNotStrip "*/*/libUpgradeVerify.so"
+        doNotStrip "*/*/libFR.so"
+        exclude 'META-INF/rxjava.properties'
+    }
+}
+// Declara as dependências (bibliotecas) para compilar o projeto
+dependencies {
+    // Inclui todos os arquivos .jar da pasta libs na compilação
+    implementation fileTree(include: ['*.jar'], dir: 'libs')
+    implementation 'com.android.support:appcompat-v7:28.0.0'
+    implementation 'com.android.support.constraint:constraint-layout:1.1.3'
+    testImplementation 'junit:junit:4.12'
+    androidTestImplementation 'com.android.support.test:runner:1.0.2'
+    androidTestImplementation 'com.android.support.test.espresso:espresso-core:3.0.2'
+    // Biblioteca implementation DJI MobileSDK 4.8.1
+    implementation 'com.dji:dji-sdk:4.8.1'
+    // Biblioteca compileOnly DJI MobileSDK 4.8.1
+    compileOnly 'com.dji:dji-sdk-provided:4.8.1'
+    // Biblioteca do Play Service Maps
+    implementation 'com.google.android.gms:play-services-maps:12.0.0'
+    // Biblioteca suporte ao multidex
+    implementation 'com.android.support:multidex:1.0.1'
+}
+ ```
