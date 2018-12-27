@@ -96,3 +96,10 @@ Além disso, especifique as permissões das necessidades do aplicativo, adiciona
         tools:ignore="ProtectedPermissions" />
 
 ```
+Finalmente, precisamos especificar o requisito para o OpenGL ES versão 2, adicionando o seguinte elemento dentro do elemento `<manifest>`:
+```xml
+   <uses-feature
+      android:glEsVersion="0x00020000"
+      android:required="true" />
+```
+Para mais detalhes sobre a descrição das permissões, consulte [Documentação do Android Maps](https://developers.google.com/maps/documentation/android-sdk/config).
