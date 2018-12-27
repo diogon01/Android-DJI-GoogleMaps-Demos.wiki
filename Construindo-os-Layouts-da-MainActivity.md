@@ -1,0 +1,4 @@
+### 1. Trabalhando no MApplication, DJIDemoApplication e ConnectionActivity
+Por favor, verifique o tutorial [Criando um aplicativo de câmera](https://developer.dji.com/mobile-sdk/documentation/android-tutorials/index.html#1-creating-mapplication-class) e o [projeto](https://github.com/DJI-Mobile-SDK-Tutorials/Android-GSDemo-Gaode-Map)de amostra deste tutorial para as implementações detalhadas de MApplication e DJIDemoApplication.
+
+Para melhorar a experiência do usuário, é melhor criar uma atividade para mostrar o status da conexão entre o Produto DJI e o SDK. Uma vez conectado, o usuário pode pressionar o botão OPEN para entrar na MainActivity. Você também pode verificar o tutorial Criando uma aplicação da câmera para aprender a implementar a Classe e o layout ConnectionActivity neste projeto.
