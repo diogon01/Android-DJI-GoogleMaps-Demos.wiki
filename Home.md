@@ -6,3 +6,7 @@ Além disso, você também saberá como testar a API de missão do waypoint com 
 Você pode fazer o download do projeto de amostra final do tutorial nesta Página do [Github](https://github.com/DJI-Mobile-SDK-Tutorials/Android-GSDemo-GoogleMap).
 
 _Observação: neste tutorial, usaremos o Phantom 4 Pro para teste, usaremos o Android Studio 3.2.1 para desenvolver o aplicativo de demonstração e usaremos a [API do Google Map](https://cloud.google.com/maps-platform/) para navegar._
+
+## Preparação
+### Configurar o ambiente de desenvolvimento do Android
+Ao longo deste tutorial, usaremos o Android Studio 3.2.1, que você pode baixar aqui:[Android Studio](http://developer.android.com/sdk/index.html)
