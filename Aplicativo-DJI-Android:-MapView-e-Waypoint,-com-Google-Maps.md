@@ -21,10 +21,24 @@ _Você pode aprender a instalar e configurar o SDK do Google Play Services consu
 
 A API do Google Maps para Android está incluída no pacote do Google Play Services. Você pode instalar o SDK do Google Play Services usando o Gerenciador do Android SDK, conforme mostrado abaixo:
 ![Adicionando o Google Play ao projeto.](https://github.com/diogon01/Android-DJI-GoogleMaps-Demos/blob/master/wiki/images/google-play-service.JPG)
-Depois que o pacote do Google Play Services for instalado. Abra o arquivo do Gradle e adicione os pacotes de bibliotecas do DJI:
-`implementation 'com.google.android.gms:play-services-maps:12.0.0'`
+### 3  Adicione os pacotes de bibliotecas do DJI e Play Service:
+O sistema de build do Android é baseado no Gradle. No projeto existe o arquivo chamado de [build.gralde](https://github.com/diogon01/Android-DJI-GoogleMaps-Demos/blob/master/app/build.gradle) padrão de todos os módulos e os arquivo `app/build.gradle`, para adicionar novas bibliotecas simplesmente adicionando isso ao seu arquivo de configuração  Gradle:
+```gradle
+dependencies {
+    implementation fileTree(include: ['*.jar'], dir: 'libs')
+    implementation 'com.android.support:appcompat-v7:28.0.0'
+    implementation 'com.android.support.constraint:constraint-layout:1.1.3'
+    testImplementation 'junit:junit:4.12'
+    androidTestImplementation 'com.android.support.test:runner:1.0.2'
+    androidTestImplementation 'com.android.support.test.espresso:espresso-core:3.0.2'
+    implementation 'com.dji:dji-sdk:4.8.1'
+    compileOnly 'com.dji:dji-sdk-provided:4.8.1'
+    implementation 'com.google.android.gms:play-services-maps:12.0.0'
+}
+
+```
 ![Build-Gradle Mobile-SDK](https://github.com/diogon01/Android-DJI-GoogleMaps-Demos/blob/master/wiki/images/build.gradle.JPG)
-### 3. Abra o AndroidManifest.xml
+### 4. Abra o AndroidManifest.xml
 Depois que o pacote do Google Play Services for instalado. Abra o arquivo [AndroidManifest.xml](https://github.com/diogon01/Android-DJI-GoogleMaps-Demos/blob/master/app/src/main/AndroidManifest.xml) do seu aplicativo e adicione o seguinte elemento como um filho do elemento `<application>`:
 ```xml
 <!-- DJI SDK -->
@@ -56,5 +70,29 @@ Depois que o pacote do Google Play Services for instalado. Abra o arquivo [Andro
         <service android:name="dji.sdk.sdkmanager.DJIGlobalService"></service>
 
         <!-- DJI SDK -->
+
+```
+Além disso, especifique as permissões das necessidades do aplicativo, adicionando elementos <uses-permission> como filhos do elemento `<manifest>` no arquivo [AndroidManifest.xml](https://github.com/diogon01/Android-DJI-GoogleMaps-Demos/blob/master/app/src/main/AndroidManifest.xml).
+```xml
+<uses-permission android:name="android.permission.BLUETOOTH" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_CONFIGURATION"
+        tools:ignore="ProtectedPermissions" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"
+        tools:ignore="ProtectedPermissions" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.MOUNT_UNMOUNT_FILESYSTEMS"
+        tools:ignore="ProtectedPermissions" />
 
 ```
