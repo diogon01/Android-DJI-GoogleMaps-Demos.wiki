@@ -11,4 +11,4 @@ _Observação: neste tutorial, usaremos o Phantom 4 Pro para teste, usaremos o A
 ### Configurar o ambiente de desenvolvimento do Android
 Ao longo deste tutorial, usaremos o Android Studio 3.2.1, que você pode baixar aqui: [Android Studio](http://developer.android.com/sdk/index.html)
 ### Dji Android MobileSDK
-Você pode baixar o mais recente Android SDK aqui: [DJI Mobile SDK paraAndroid](https://github.com/dji-sdk/Mobile-SDK-Android)
+Você pode baixar o mais recente Android SDK aqui: [DJI Mobile SDK para Android](https://github.com/dji-sdk/Mobile-SDK-Android)
