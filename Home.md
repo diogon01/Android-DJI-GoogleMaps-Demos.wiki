@@ -14,3 +14,5 @@ Ao longo deste tutorial, usaremos o Android Studio 3.2.1, que você pode baixar 
 Você pode baixar o mais recente Android SDK aqui: [DJI Mobile SDK para Android](https://github.com/dji-sdk/Mobile-SDK-Android)
 ### Configurar a API do Google Maps para Android
 Para o mapa funcionar precisamos criar uma chave de autenticaçao no serviço do Google. A criaçao das chaves é feita no Google Developer Console, pode ser acessado na seguinte pagina: [Google Developer Console](https://console.developers.google.com)
+### 1. Crie o projeto
+Abra o Android Studio e selecione **File -> New -> New Project** para criar um novo projeto, chamado "GSDemo". Digite o domínio da empresa e o nome do pacote (aqui usamos "googlemap.gsdemo.agro42.com.gsdemo") que você quer e pressione Próximo. Defina a versão do SDIM do mimimum como `API 19: Android 4.4 (KitKat)` para "Telefone e Tablet" e pressione Avançar. Em seguida, selecione "Atividade Vazia" e pressione Próximo. Por último, deixe o nome da atividade como "MainActivity" e o nome do layout como "activity_main", pressione "Finish" para criar o projeto.
