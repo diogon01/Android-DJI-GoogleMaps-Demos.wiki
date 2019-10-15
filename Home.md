@@ -1,6 +1,6 @@
 # Bem vindo, ao tutorial de instalação e configuração e desenvolvimento do aplicativo para Drones DJI utilizando o Mobile SDK 
-### O objetivo desse aplicativo dar autonomia as missões de voo de qualquer drone fabricado pela DJI inclusive os mais recentes como exemplo ( Matrice 210 V2, Matrice 100, Matrice 600 e etc)  
-Home
+### O objetivo dessa aplicação é dar autonomia as missões de voo de qualquer drone fabricado pela DJI inclusive os mais recentes como exemplo ( Matrice 210 V2, Matrice 100, Matrice 600 e etc).
+
 1. [Introdução](https://github.com/diogon01/Android-DJI-GoogleMaps-Demos/wiki/1.-Introdu%C3%A7%C3%A3o)
 2. [Preparação](https://github.com/diogon01/Android-DJI-GoogleMaps-Demos/wiki/2.-Prepara%C3%A7%C3%A3o)
 3. [Construindo os Layouts da MainActivity](https://github.com/diogon01/Android-DJI-GoogleMaps-Demos/wiki/3.-Construindo-os-Layouts-da-MainActivity)
